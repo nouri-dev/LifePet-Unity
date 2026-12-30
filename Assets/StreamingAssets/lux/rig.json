@@ -1,0 +1,78 @@
+{
+  "canvas": 512,
+  "baseline": 492,
+  "layers": [
+    {
+      "name": "lantern-left",
+      "file": "rig/lantern-left.png",
+      "pivot": [
+        142,
+        148
+      ]
+    },
+    {
+      "name": "lantern-right",
+      "file": "rig/lantern-right.png",
+      "pivot": [
+        366,
+        182
+      ]
+    },
+    {
+      "name": "body",
+      "file": "rig/body.png",
+      "pivot": [
+        256,
+        492
+      ]
+    },
+    {
+      "name": "feet-hem",
+      "file": "rig/feet-hem.png",
+      "pivot": [
+        256,
+        468
+      ]
+    },
+    {
+      "name": "arm-left",
+      "file": "rig/arm-left.png",
+      "pivot": [
+        208,
+        272
+      ]
+    },
+    {
+      "name": "arm-right",
+      "file": "rig/arm-right.png",
+      "pivot": [
+        318,
+        272
+      ]
+    },
+    {
+      "name": "head",
+      "file": "rig/head.png",
+      "pivot": [
+        256,
+        228
+      ]
+    },
+    {
+      "name": "hat",
+      "file": "rig/hat.png",
+      "pivot": [
+        256,
+        142
+      ]
+    },
+    {
+      "name": "sparkles",
+      "file": "rig/sparkles.png",
+      "pivot": [
+        256,
+        256
+      ]
+    }
+  ]
+}
